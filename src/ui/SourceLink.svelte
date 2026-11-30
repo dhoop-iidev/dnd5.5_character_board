@@ -27,9 +27,6 @@
     {#if source.pack}<span class="book"
         >{tr(packBook(source.pack)) || source.pack}{source.bookPage ? ` ${tr(UI.page)} ${source.bookPage}` : ''}</span
       >{:else if source.book}<span>{source.book}</span>{/if}
-    {#if source.houseRule}
-      <span class="house">{tr(UI.houseRule)} #{source.houseRule}</span>
-    {/if}
   </span>
 {/if}
 
@@ -43,8 +40,5 @@
   }
   a {
     color: var(--accent);
-  }
-  .house {
-    font-style: italic;
   }
 </style>

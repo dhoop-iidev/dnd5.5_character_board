@@ -38,9 +38,9 @@
 <div class="custom">
   <p class="sub">
     {tr({
-      en: 'Custom background (house rule #3): three abilities, two skills, one tool and one Origin feat of your choice; equipment: 50 GP.',
-      fr: 'Historique personnalisé (règle maison n° 3) : trois caractéristiques, deux compétences, un outil et un don d’origine au choix ; équipement : 50 po.',
-      es: 'Trasfondo personalizado (regla de la casa n.º 3): tres características, dos habilidades, una herramienta y una dote de origen a elegir; equipo: 50 po.',
+      en: 'Custom background: three abilities, two skills, one tool and one Origin feat of your choice; equipment: 50 GP.',
+      fr: 'Historique personnalisé : trois caractéristiques, deux compétences, un outil et un don d’origine au choix ; équipement : 50 po.',
+      es: 'Trasfondo personalizado: tres características, dos habilidades, una herramienta y una dote de origen a elegir; equipo: 50 po.',
     })}
   </p>
   <div class="fields">
@@ -106,9 +106,9 @@
   {#if isCustomFeat}
     <p class="sub">
       {tr({
-        en: 'Custom feat (house rule #4), from another book, in your own words with the book and page.',
-        fr: 'Don personnalisé (règle maison n° 4), d’un autre livre, dans vos propres mots, avec le livre et la page.',
-        es: 'Dote personalizada (regla de la casa n.º 4), de otro libro, con tus propias palabras, el libro y la página.',
+        en: 'Custom feat, from another book, in your own words with the book and page.',
+        fr: 'Don personnalisé, d’un autre livre, dans vos propres mots, avec le livre et la page.',
+        es: 'Dote personalizada, de otro libro, con tus propias palabras, el libro y la página.',
       })}
     </p>
     {#key featId}<CustomFeatsEditor only={featId} />{/key}

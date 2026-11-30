@@ -37,9 +37,9 @@ export function backgroundDef(bg: Background | undefined, rules: Rules): Backgro
     tool: tool?.name ?? { en: '', fr: '', es: '' },
     equipment: gp,
     text: {
-      en: `<p>A background built by the player (house rule #${CUSTOM_BACKGROUND_HOUSE_RULE}), with the parts of an SRD background: three abilities for the +2/+1 or +1/+1/+1, one Origin feat, two skill proficiencies, one tool proficiency and ${gp.en} of equipment.</p>`,
-      fr: `<p>Un historique composé par le joueur (règle maison n° ${CUSTOM_BACKGROUND_HOUSE_RULE}), avec les éléments d’un historique du SRD : trois caractéristiques pour le +2/+1 ou +1/+1/+1, un don d’origine, deux maîtrises de compétence, une maîtrise d’outils et ${gp.fr} d’équipement.</p>`,
-      es: `<p>Un trasfondo creado por el jugador (regla de la casa n.º ${CUSTOM_BACKGROUND_HOUSE_RULE}), con las partes de un trasfondo del SRD: tres características para el +2/+1 o +1/+1/+1, una dote de origen, dos competencias en habilidades, una competencia con herramientas y ${gp.es} de equipo.</p>`,
+      en: `<p>A background built by the player, with the parts of an SRD background: three abilities for the +2/+1 or +1/+1/+1, one Origin feat, two skill proficiencies, one tool proficiency and ${gp.en} of equipment.</p>`,
+      fr: `<p>Un historique composé par le joueur, avec les éléments d’un historique du SRD : trois caractéristiques pour le +2/+1 ou +1/+1/+1, un don d’origine, deux maîtrises de compétence, une maîtrise d’outils et ${gp.fr} d’équipement.</p>`,
+      es: `<p>Un trasfondo creado por el jugador, con las partes de un trasfondo del SRD: tres características para el +2/+1 o +1/+1/+1, una dote de origen, dos competencias en habilidades, una competencia con herramientas y ${gp.es} de equipo.</p>`,
     },
     source: {
       page: 83,

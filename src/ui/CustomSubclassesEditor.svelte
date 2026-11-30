@@ -183,9 +183,9 @@
 <h4>{tr({ en: 'Custom subclasses', fr: 'Sous-classes personnalisées', es: 'Subclases personalizadas' })}</h4>
 <p class="sub">
   {tr({
-    en: 'Subclasses from other books (house rule #5), in your own words with the book and page. They then appear in the subclass menu at class level 3. Export one to reuse it for another character.',
-    fr: 'Sous-classes d’autres livres (règle maison n° 5), dans vos propres mots, avec le livre et la page. Elles apparaissent ensuite dans le menu de sous-classe au niveau de classe 3. Exportez-en une pour la réutiliser avec un autre personnage.',
-    es: 'Subclases de otros libros (regla de la casa n.º 5), con tus propias palabras, el libro y la página. Después aparecen en el menú de subclase en el nivel de clase 3. Exporta una para reutilizarla con otro personaje.',
+    en: 'Subclasses from other books, in your own words with the book and page. They then appear in the subclass menu at class level 3. Export one to reuse it for another character.',
+    fr: 'Sous-classes d’autres livres, dans vos propres mots, avec le livre et la page. Elles apparaissent ensuite dans le menu de sous-classe au niveau de classe 3. Exportez-en une pour la réutiliser avec un autre personnage.',
+    es: 'Subclases de otros libros, con tus propias palabras, el libro y la página. Después aparecen en el menú de subclase en el nivel de clase 3. Exporta una para reutilizarla con otro personaje.',
   })}
 </p>
 

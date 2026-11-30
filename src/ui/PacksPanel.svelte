@@ -33,9 +33,9 @@
 <div class="packs">
   <p class="hint">
     {tr({
-      en: 'Content from your own books (house rule #7): one pack file per book, kept in this browser. Characters keep a copy of what they use, so their files open anywhere.',
-      fr: 'Le contenu de vos propres livres (règle maison n° 7) : un fichier de pack par livre, conservé dans ce navigateur. Les personnages gardent une copie de ce qu’ils utilisent : leurs fichiers s’ouvrent partout.',
-      es: 'El contenido de tus propios libros (regla de la casa n.º 7): un archivo de paquete por libro, guardado en este navegador. Los personajes guardan una copia de lo que usan, así que sus archivos se abren en cualquier parte.',
+      en: 'Content from your own books: one pack file per book, kept in this browser. Characters keep a copy of what they use, so their files open anywhere.',
+      fr: 'Le contenu de vos propres livres : un fichier de pack par livre, conservé dans ce navigateur. Les personnages gardent une copie de ce qu’ils utilisent : leurs fichiers s’ouvrent partout.',
+      es: 'El contenido de tus propios libros: un archivo de paquete por libro, guardado en este navegador. Los personajes guardan una copia de lo que usan, así que sus archivos se abren en cualquier parte.',
     })}
   </p>
   {#if packs.stored.length}

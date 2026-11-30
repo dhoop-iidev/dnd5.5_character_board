@@ -157,9 +157,9 @@
   {#if isCustomSpecies}
     <p class="sub">
       {tr({
-        en: 'Custom species (house rule #6), from another book, in your own words with the book and page. Under the 2024 rules it gives no ability score increases: those come from your background.',
-        fr: 'Espèce personnalisée (règle maison n° 6), d’un autre livre, dans vos propres mots, avec le livre et la page. Selon les règles de 2024, elle ne donne aucune augmentation de caractéristique : celles-ci viennent de l’historique.',
-        es: 'Especie personalizada (regla de la casa n.º 6), de otro libro, con tus propias palabras, el libro y la página. Según las reglas de 2024 no da aumentos de característica: vienen del trasfondo.',
+        en: 'Custom species, from another book, in your own words with the book and page. Under the 2024 rules it gives no ability score increases: those come from your background.',
+        fr: 'Espèce personnalisée, d’un autre livre, dans vos propres mots, avec le livre et la page. Selon les règles de 2024, elle ne donne aucune augmentation de caractéristique : celles-ci viennent de l’historique.',
+        es: 'Especie personalizada, de otro libro, con tus propias palabras, el libro y la página. Según las reglas de 2024 no da aumentos de característica: vienen del trasfondo.',
       })}
     </p>
     {#key c.speciesId}<CustomSpeciesEditor only={c.speciesId} />{/key}
@@ -202,9 +202,9 @@
     <label class="swap">
       <span class="meta"
         >{tr({
-          en: `${sk?.name.en} is given twice (${d.sources.map((x) => x.en).join(', ')}): you may take another skill instead (house rule #8)`,
-          fr: `${sk?.name.fr} est accordée deux fois (${d.sources.map((x) => x.fr).join(', ')}) : vous pouvez prendre une autre compétence à la place (règle maison n° 8)`,
-          es: `${sk?.name.es} se otorga dos veces (${d.sources.map((x) => x.es ?? x.en).join(', ')}): puedes elegir otra habilidad en su lugar (regla de la casa n.º 8)`,
+          en: `${sk?.name.en} is given twice (${d.sources.map((x) => x.en).join(', ')}): you may take another skill instead`,
+          fr: `${sk?.name.fr} est accordée deux fois (${d.sources.map((x) => x.fr).join(', ')}) : vous pouvez prendre une autre compétence à la place`,
+          es: `${sk?.name.es} se otorga dos veces (${d.sources.map((x) => x.es ?? x.en).join(', ')}): puedes elegir otra habilidad en su lugar`,
         })}</span
       >
       <select

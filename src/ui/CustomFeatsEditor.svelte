@@ -68,9 +68,9 @@
   <h4>{tr({ en: 'Custom feats', fr: 'Dons personnalisés', es: 'Dotes personalizadas' })}</h4>
   <p class="sub">
     {tr({
-      en: 'Feats from other books (house rule #4), in your own words with the book and page. They then appear in the feat menus above, like the SRD ones.',
-      fr: 'Dons d’autres livres (règle maison n° 4), dans vos propres mots, avec le livre et la page. Ils apparaissent ensuite dans les menus de dons ci-dessus, comme ceux du SRD.',
-      es: 'Dotes de otros libros (regla de la casa n.º 4), con tus propias palabras, el libro y la página. Después aparecen en los menús de dotes de arriba, como las del SRD.',
+      en: 'Feats from other books, in your own words with the book and page. They then appear in the feat menus above, like the SRD ones.',
+      fr: 'Dons d’autres livres, dans vos propres mots, avec le livre et la page. Ils apparaissent ensuite dans les menus de dons ci-dessus, comme ceux du SRD.',
+      es: 'Dotes de otros libros, con tus propias palabras, el libro y la página. Después aparecen en los menús de dotes de arriba, como las del SRD.',
     })}
   </p>
 {/if}

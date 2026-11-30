@@ -96,7 +96,6 @@ export const UI = {
   ritual: L('Ritual', 'Rituel', 'Ritual'),
   theme: L('Theme', 'Thème', 'Tema'),
   prerequisites: L('Prerequisite', 'Prérequis', 'Requisito'),
-  houseRule: L('House rule', 'Règle maison', 'Regla de la casa'),
   describedOnly: L('described only', 'décrit seulement', 'solo descrito'),
   wildShape: L('Wild Shape', 'Forme sauvage', 'Forma salvaje'),
   knownForms: L('Known forms', 'Formes connues', 'Formas conocidas'),

@@ -146,9 +146,9 @@
   <h4>{tr({ en: 'Custom species', fr: 'Espèces personnalisées', es: 'Especies personalizadas' })}</h4>
   <p class="sub">
     {tr({
-      en: 'Species from other books (house rule #6), in your own words with the book and page. Under the 2024 rules they give no ability score increases: those come from your background. They then appear in the Origin’s species menu.',
-      fr: 'Espèces d’autres livres (règle maison n° 6), dans vos propres mots, avec le livre et la page. Selon les règles de 2024, elles ne donnent aucune augmentation de caractéristique : celles-ci viennent de l’historique. Elles apparaissent ensuite dans le menu des espèces de l’Origine.',
-      es: 'Especies de otros libros (regla de la casa n.º 6), con tus propias palabras, el libro y la página. Según las reglas de 2024 no dan aumentos de característica: vienen del trasfondo. Después aparecen en el menú de especies del Origen.',
+      en: 'Species from other books, in your own words with the book and page. Under the 2024 rules they give no ability score increases: those come from your background. They then appear in the Origin’s species menu.',
+      fr: 'Espèces d’autres livres, dans vos propres mots, avec le livre et la page. Selon les règles de 2024, elles ne donnent aucune augmentation de caractéristique : celles-ci viennent de l’historique. Elles apparaissent ensuite dans le menu des espèces de l’Origine.',
+      es: 'Especies de otros libros, con tus propias palabras, el libro y la página. Según las reglas de 2024 no dan aumentos de característica: vienen del trasfondo. Después aparecen en el menú de especies del Origen.',
     })}
   </p>
 {/if}

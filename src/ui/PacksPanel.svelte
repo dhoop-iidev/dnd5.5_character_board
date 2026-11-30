@@ -12,13 +12,23 @@
   async function load(e: Event) {
     const file = (e.currentTarget as HTMLInputElement).files?.[0]
     if (!file) return
+    let raw: { kind?: unknown; id?: unknown; book?: unknown } | undefined
     try {
-      const pack = readPack(JSON.parse(await file.text()))
+      raw = JSON.parse(await file.text())
+      const pack = readPack(raw)
       await storePack(pack)
       location.reload()
     } catch (err) {
-      message =
-        tr({ en: 'Loading failed: ', fr: 'Échec du chargement : ', es: 'Error al cargar: ' }) + (err as Error).message
+      // A pack's source header (`<book>/pack.json`: id and title only) is picked by mistake for the built pack
+      // (`dist/<id>.pack.json`, made by tools/build_pack.py).
+      const id = raw && !raw.kind && typeof raw.id === 'string' && raw.book ? raw.id : undefined
+      message = id
+        ? tr({
+            en: `This is the pack’s source file, not the pack: load ${id}.pack.json from the dist folder.`,
+            fr: `C’est le fichier source du pack, pas le pack : chargez ${id}.pack.json dans le dossier dist.`,
+            es: `Es el archivo fuente del paquete, no el paquete: carga ${id}.pack.json de la carpeta dist.`,
+          })
+        : tr({ en: 'Loading failed: ', fr: 'Échec du chargement : ', es: 'Error al cargar: ' }) + (err as Error).message
     } finally {
       if (fileInput) fileInput.value = ''
     }
